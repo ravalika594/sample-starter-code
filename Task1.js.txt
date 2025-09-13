@@ -1,0 +1,15 @@
+// React Component
+function ProductCard({ name, price }) {
+  return (
+    <div className="card">
+      <h3>{name}</h3>
+      <p>Price: ${price}</p>
+    </div>
+  );
+}
+
+// Express API
+app.get("/api/products", async (req, res) => {
+  const products = await Product.find();
+  res.json(products);
+});
